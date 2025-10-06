@@ -24,23 +24,32 @@ It demonstrates basic state management with **flutter_bloc**, navigation using *
 ## 🏗️ Project Structure
 lib/
 ├─ main.dart
-├─ app_router.dart
+| core/routes/
+| |     └─ app_router.dart
 ├─ features/
 │ └─ generation/
 │ ├─ data/
-│ │ └─ mock_api.dart
+│ │     └─ mock_api.dart
 │ ├─ logic/
-│ │ ├─ generation_bloc.dart
-│ │ ├─ generation_event.dart
-│ │ └─ generation_state.dart
-│ └─ presentation/
-│ ├─ prompt_screen.dart
-│ └─ result_screen.dart
+│ │     ├─ generation_bloc.dart
+│ │     ├─ generation_event.dart
+│ │     └─ generation_state.dart
+│ ├─ presentation/
+| | └─ pages/
+│ |     ├─ prompt_screen.dart
+│ |     └─ result_screen.dart
+| ├─ widgets/
 
 ---
 
+## 🎥 Demo Preview
 
-https://github.com/user-attachments/assets/ebc86948-7b7d-4930-935c-552e9a847532
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/ebc86948-7b7d-4930-935c-552e9a847532" width="400" controls>
+  </video>
+</p>
+
+
 
 
 
